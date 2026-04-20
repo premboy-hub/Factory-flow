@@ -1,0 +1,3 @@
+[build]
+  command = "mkdir -p dist/client && cp index.html dist/client/index.html"
+  publish = "dist/client"
